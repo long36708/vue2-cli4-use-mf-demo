@@ -7,7 +7,9 @@
 
 <script>
 import HelloWorld from './components/HelloWorld.vue'
+import { loadRemote } from '@module-federation/enhanced/runtime';
 
+// loadRemote('remote1');
 export default {
   name: 'App',
   components: {

@@ -1,4 +1,4 @@
-# vue2-cli4-use-mf-demo
+# vue2-cli4-use-mf-demo 使用模块联邦2.0 运行时的webpack4 demo
 
 ## Project setup
 ```
