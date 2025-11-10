@@ -22,8 +22,7 @@ const mf = createInstance({
   name: 'mf_host',
   remotes: [
     {
-      name: 'remote1',
-      alias: 'remote-1',
+      name: 'vue2App',
       entry: 'http://localhost:9000/mf-manifest.json',
     }
   ]

@@ -1,2 +1,6 @@
 onlyBuiltDependencies:
+  - core-js
+  - ejs
   - esbuild
+  - fsevents
+  - yorkie
