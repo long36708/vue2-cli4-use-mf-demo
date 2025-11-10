@@ -1,7 +1,7 @@
 <template>
   <div id="app">
     <img alt="Vue logo" src="./assets/logo.png">
-<!--    <HelloWorld msg="Welcome to Your Vue.js App"/>-->
+    <!--    <HelloWorld msg="Welcome to Your Vue.js App"/>-->
     <VueButton/>
   </div>
 </template>
@@ -12,11 +12,9 @@ import HelloWorld from './components/HelloWorld.vue'
 // import { loadRemote } from '@module-federation/enhanced/dist/runtime';
 // import enhanced from '@module-federation/enhanced';
 // const {loadRemote} = enhanced.runtime
-
 // loadRemote('remote1');
-
 // 如果没有使用构建插件，那么可以创建新的实例，并注册模块
-import { createInstance } from '@module-federation/enhanced/runtime';
+import {createInstance} from '@module-federation/enhanced/runtime';
 
 const mf = createInstance({
   name: 'mf_host',
@@ -28,7 +26,7 @@ const mf = createInstance({
   ]
 });
 
-const VueButton = ()=>mf.loadRemote('vue2App/Button')
+const VueButton = () => mf.loadRemote('vue2App/Button')
 export default {
   name: 'App',
   components: {

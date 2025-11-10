@@ -1,6 +1,9 @@
 const path = require('path');
 
 module.exports = {
+    // 需要 babel 编译的三方依赖
+    // babel-loader 默认忽略 node_modules 中的文件，需要在配置中添加
+    // 添加 @module-federation/ 开头的依赖，因为它使用了es6语法，比如可选链运算符等
     transpileDependencies: [
         /@module-federation/,
     ],
@@ -18,15 +21,15 @@ module.exports = {
                     __dirname,
                     'node_modules/@module-federation/enhanced/dist/src/runtime.js'
                 ),
-                // 可选：为整个包设置别名
-                '@module-federation/runtime-tools': path.resolve(
-                    __dirname,
-                    'node_modules/@module-federation/runtime-tools'
-                ),
-                '@module-federation/enhanced': path.resolve(
-                    __dirname,
-                    'node_modules/@module-federation/enhanced'
-                )
+                // // 可选：为整个包设置别名
+                // '@module-federation/runtime-tools': path.resolve(
+                //     __dirname,
+                //     'node_modules/@module-federation/runtime-tools'
+                // ),
+                // '@module-federation/enhanced': path.resolve(
+                //     __dirname,
+                //     'node_modules/@module-federation/enhanced'
+                // )
             }
         }
     }
